@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import ProfileCard from './Components/ProfileCard';
-import profileData from "./data/profiles";
+import profileData from "./Components/profiles";
 import './App.css'
 
 function App() {
